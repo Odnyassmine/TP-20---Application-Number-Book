@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "C:\\Users\\setup game\\.gradle\\daemon\\8.7\\com.example.numberbook.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\setup game\\.gradle\\daemon\\8.7\\com.example.numberbook.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.numberbook.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.numberbook.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\setup game\\.gradle\\daemon\\8.7\\com.example.numberbook.app-debug-32:\\layout_item_contact.xml.flat",
+        "source": "C:\\Users\\setup game\\.gradle\\daemon\\8.7\\com.example.numberbook.app-main-34:\\layout\\item_contact.xml"
+    }
+]

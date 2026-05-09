@@ -1,0 +1,11 @@
+R_DEF: Internal format may change without notice
+local
+id btnLoadContacts
+id etKeyword
+id recyclerViewContacts
+id tvName
+id tvPhone
+layout activity_main
+layout item_contact
+string app_name
+style Theme.NumberBook
